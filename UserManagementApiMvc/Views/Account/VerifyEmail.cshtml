@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "Email Verification";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-body text-center">
+                @if (ViewBag.IsSuccess == true)
+                {
+                    <div class="alert alert-success">
+                        <h5>@ViewBag.Message</h5>
+                    </div>
+                    <a asp-action="Login" class="btn btn-primary">Click here to Login</a>
+                }
+                else
+                {
+                    <div class="alert alert-danger">
+                        <h5>@ViewBag.Message</h5>
+                    </div>
+                    <a asp-action="Register" class="btn btn-secondary">Go to Registration</a>
+                }
+            </div>
+        </div>
+    </div>
+</div>

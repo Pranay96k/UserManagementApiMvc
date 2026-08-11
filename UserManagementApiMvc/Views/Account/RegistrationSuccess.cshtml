@@ -1,0 +1,24 @@
+@{
+    ViewData["Title"] = "Registration Successful";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">Registration Successful</h4>
+            </div>
+            <div class="card-body text-center">
+                <i class="bi bi-check-circle" style="font-size: 3rem; color: green;"></i>
+                <p class="mt-3">@TempData["SuccessMessage"]</p>
+                @* @if (TempData["VerificationLink"] != null)
+                {
+                    <p class="text-muted">For testing purposes, you can verify directly:</p>
+                    <a href="@TempData["VerificationLink"]" class="btn btn-outline-primary">Verify Email</a>
+                } *@
+                <hr />
+                <a asp-action="Login" class="btn btn-primary">Go to Login</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,35 @@
+@model UserManagementApiMvc.Models.UserDetailsViewModel
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0">@(Model.Language == "DE" ? "Benutzerdetails" : "User Details")</h4>
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered">
+                    <tr>
+                        <th>@Model.LabelName</th>
+                        <td>@Model.Name</td>
+                    </tr>
+                    <tr>
+                        <th>@Model.LabelUsername</th>
+                        <td>@Model.Username</td>
+                    </tr>
+                    <tr>
+                        <th>@Model.LabelLanguage</th>
+                        <td>@Model.Language</td>
+                    </tr>
+                    <tr>
+                        <th>@Model.LabelMobileNumber</th>
+                        <td>@(string.IsNullOrEmpty(Model.MobileNumber) ? "-" : Model.MobileNumber)</td>
+                    </tr>
+                </table>
+                <a asp-action="Logout" class="btn btn-danger">Logout</a>
+            </div>
+        </div>
+    </div>
+</div>

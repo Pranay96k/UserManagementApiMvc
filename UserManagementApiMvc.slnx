@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UserFetchApp/UserFetchApp.csproj" />
+  <Project Path="UserManagementApiMvc/UserManagementApiMvc.csproj" />
+</Solution>
